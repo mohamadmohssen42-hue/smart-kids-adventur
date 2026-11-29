@@ -1,4 +1,3 @@
-
 name: Build Smart Kids V3
 
 on:
@@ -21,8 +20,8 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract V2
-        run: unzip -o SmartKidsAdventures_V2.zip
+      - name: Extract V3
+        run: unzip -o SmartKidsAdventures_V3.zip
 
       - name: Fix JVM settings
         run: |
@@ -46,5 +45,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: SmartKids-Adventures-V2-APK
+          name: SmartKids-Adventures-V3-APK
           path: SmartKidsAdventures/app/build/outputs/apk/debug/app-debug.apk
