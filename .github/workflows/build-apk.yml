@@ -1,5 +1,5 @@
 
-name: Build Smart Kids APK
+name: Build Smart Kids V2
 
 on:
   workflow_dispatch:
@@ -21,8 +21,8 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract project
-        run: unzip -o SmartKidsAdventures_Android_Project.zip
+      - name: Extract V2
+        run: unzip -o SmartKidsAdventures_V2.zip
 
       - name: Fix JVM settings
         run: |
@@ -46,5 +46,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: SmartKids-Adventures-APK
+          name: SmartKids-Adventures-V2-APK
           path: SmartKidsAdventures/app/build/outputs/apk/debug/app-debug.apk
