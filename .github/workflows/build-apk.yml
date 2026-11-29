@@ -1,5 +1,5 @@
 
-name: Build Smart Kids V2
+name: Build Smart Kids V3
 
 on:
   workflow_dispatch:
